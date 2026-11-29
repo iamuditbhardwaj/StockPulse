@@ -123,10 +123,8 @@ Install the following before starting:
 
 ### 1. Clone the Repository
 
-Replace `YOUR_GITHUB_REPOSITORY_URL` with the URL of your GitHub repository.
-
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/iamuditbhardwaj/StockPulse
 ```
 
 ### 2. Open the Project Directory
